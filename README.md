@@ -8,4 +8,6 @@ Desarrollador C++ / Linux / Android. Me gustan los ports nativos, el reverse eng
   - [Discord](https://discord.gg/W3YZJttT)
 - 🖼️ **xalive-wallpaper** — fondo de pantalla animado para X11/XFCE.
 
+📺 **YouTube:** [@P4AUCROSSPLATFORM](https://www.youtube.com/@P4AUCROSSPLATFORM) — novedades, actualizaciones, cómo funciona y tutoriales.
+
 **Stack:** C++ · Python · Linux · Vulkan · Android · Reverse Engineering
